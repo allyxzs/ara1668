@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "name": "Coleoptera",
+      "value": 42,
+      "secondary": 12
+    },
+    {
+      "name": "Lepidoptera",
+      "value": 35,
+      "secondary": 28
+    },
+    {
+      "name": "Hymenoptera",
+      "value": 51,
+      "secondary": 9
+    },
+    {
+      "name": "Diptera",
+      "value": 28,
+      "secondary": 6
+    },
+    {
+      "name": "Hemiptera",
+      "value": 19,
+      "secondary": 11
+    },
+    {
+      "name": "Orthoptera",
+      "value": 14,
+      "secondary": 32
+    }
+  ]
+}
